@@ -21,7 +21,7 @@ npm run dev
 
 Open the local URL printed by Astro. The main page content is `src/paper.mdx`.
 The Code button links to this repository; the Paper button downloads
-`public/ICDE2027.pdf`.
+`public/TabCD-VLDB2027.pdf`.
 
 To check the demo and build a production version:
 
@@ -57,7 +57,7 @@ Only source and the paper assets are tracked. Do not commit `node_modules/`,
 - `src/lib/bike-demo.js` and `src/scripts/bike-demo.js`: finite-domain semantics
   and UI behavior. The demo illustrates `total = casual + registered` over
   integers 0–60 and does not perform model inference.
-- `public/ICDE2027.pdf`: the earlier manuscript displayed on the site, copied without modification.
+- `public/TabCD-VLDB2027.pdf`: the VLDB submission PDF, copied without modification.
 - `public/citation.bib`: manuscript citation for the four authors.
 - `src/assets/paper/`: four figures rendered directly from the supplied PDF.
 - `PAPER_PROVENANCE.json`: PDF hash, figure numbers, crop coordinates, and hashes.
@@ -68,7 +68,7 @@ updating the page. The optional figure preparation helper requires Python and
 PyMuPDF and is not part of deployment:
 
 ```sh
-python scripts/prepare-paper-assets.py /path/to/ICDE2027.pdf
+python scripts/prepare-paper-assets.py /path/to/TabCD-VLDB2027.pdf
 ```
 
 Update its page/crop coordinates for a revised paper before running it.

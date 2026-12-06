@@ -1,6 +1,6 @@
 # From Rules to Rows: Exact Constrained Decoding for LLM-Based Tabular Synthesis
 
-[Project website and interactive demo](https://zw-siyuan.github.io/TabCD/) · [Earlier manuscript](https://zw-siyuan.github.io/TabCD/ICDE2027.pdf)
+[Project website and interactive demo](https://zw-siyuan.github.io/TabCD/) · [Paper (VLDB 2027 submission)](https://zw-siyuan.github.io/TabCD/TabCD-VLDB2027.pdf)
 
 ## Paper reproduction
 

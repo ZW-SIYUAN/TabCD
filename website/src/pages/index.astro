@@ -27,7 +27,7 @@ const {
 const baseUrl = import.meta.env.BASE_URL;
 const prefix = baseUrl.endsWith("/") ? baseUrl : baseUrl + "/";
 const canonicalUrl = Astro.site ? new URL(prefix, Astro.site).href : undefined;
-const pdfUrl = canonicalUrl ? new URL("ICDE2027.pdf", canonicalUrl).href : undefined;
+const pdfUrl = canonicalUrl ? new URL("TabCD-VLDB2027.pdf", canonicalUrl).href : undefined;
 ---
 
 <!doctype html>

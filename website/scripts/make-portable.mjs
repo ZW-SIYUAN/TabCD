@@ -6,7 +6,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '../dist');
 const base = (process.env.BASE_PATH || '/').replace(/\/$/, '') + '/';
 const escaped = base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const assetPrefix = new RegExp(`(["'\\s,(])${escaped}_astro/`, 'g');
-const publicPrefix = new RegExp(`(["'])${escaped}(ICDE2027\\.pdf|citation\\.bib|favicon\\.svg|tabcd-logo\\.svg)`, 'g');
+const publicPrefix = new RegExp(`(["'])${escaped}(TabCD-VLDB2027\\.pdf|citation\\.bib|favicon\\.svg|tabcd-logo\\.svg)`, 'g');
 const files = await readdir(root, { recursive: true });
 let adjusted = 0;
 for (const name of files) {
