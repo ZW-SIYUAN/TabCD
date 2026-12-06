@@ -1,0 +1,21 @@
+task,dataset,category,rule_source,source_url,source_version,columns,rows,requested_rows,validation_test_shared,train_rows,validation_rows,test_rows,rule_bundle
+thyroid,Thyroid,C0,D,https://archive.ics.uci.edu/dataset/102/thyroid+disease,allhypo.data and allhypo.test,30,3772,2520,False,2520,280,972,frozen_full_bundle
+retailrocket,RetailRocket,C0,D,https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset,"events.csv, reservoir seed 4401, chronological split",5,20000,16000,False,16000,2000,2000,frozen_full_bundle
+nursery,Nursery,C0,P,https://archive.ics.uci.edu/dataset/76/nursery,"UCI 76, complete released relation",9,12960,10368,False,10368,1296,1296,released_complete_relation
+tic-tac-toe,Tic-Tac-Toe,C0,P,https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame,"UCI 101, complete released relation",10,958,766,False,766,96,96,released_complete_relation
+hfgf-lookup_test_v0,HFGF,C0,P,https://github.com/Chaithra-U/HFGF/tree/baf9444174d4992a745636ff2ad488594e97790c/Benchmark_data,test_v0.csv,7,100,80,False,80,10,10,lookup_test_v0
+hfgf-lookup_test_v1,HFGF,C0,P,https://github.com/Chaithra-U/HFGF/tree/baf9444174d4992a745636ff2ad488594e97790c/Benchmark_data,test_v1.csv,7,1000,800,False,800,100,100,lookup_test_v1
+hfgf-lookup_test_check,HFGF,C0,P,https://github.com/Chaithra-U/HFGF/tree/baf9444174d4992a745636ff2ad488594e97790c/Benchmark_data,test_check.csv,8,100,80,False,80,10,10,lookup_test_check
+hfgf-lookup_test_check_v3_imbalance,HFGF,C0,P,https://github.com/Chaithra-U/HFGF/tree/baf9444174d4992a745636ff2ad488594e97790c/Benchmark_data,test_check_v3_imbalance.csv,15,100,80,False,80,10,10,lookup_test_check_v3_imbalance
+steel,Steel Plates,C1,D,https://doi.org/10.6084/m9.figshare.26830996.v1,C-DGM v1 faults train/val/test,28,1941,1553,False,1553,193,195,steel_definition_orders
+dry-bean,Dry Bean,C1,D,https://archive.ics.uci.edu/dataset/602/dry+bean+dataset,UCI 602 saved source snapshot,17,13611,10887,False,10887,1362,1362,declared_core
+computer-hardware,Computer Hardware,C1,D,https://archive.ics.uci.edu/dataset/29/computer+hardware,UCI 29 saved source snapshot,10,209,167,False,167,21,21,declared_core
+wine-quality,Wine Quality,C1,D,https://archive.ics.uci.edu/dataset/186/wine+quality,UCI 186 red and white with color,13,6497,5194,False,5194,645,658,declared_core
+syn-affine,Syn-Affine,C2,D,,project data_v0.1.1/D1,3,4851,4620,True,4620,231,231,frozen_full_bundle
+daily-demand,Daily Demand,C2,D,https://archive.ics.uci.edu/dataset/409/daily+demand+forecasting+orders,UCI 409 saved source snapshot,13,60,48,False,48,6,6,daily_type_accounting
+syn-f5,Syn-F5,C3,D,,project data_v0.1.1/D2,4,6000,4800,True,4800,1200,1200,frozen_full_bundle
+heloc,HELOC,H(C0+C1),D,https://doi.org/10.6084/m9.figshare.26830996.v1,FICO HELOC via C-DGM v1 heloc train/val/test,24,9872,7897,False,7897,1755,220,heloc_observed_value_orders
+bike,Bike,H(C0+C2),P,https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset,hour.csv; project data_v0.1.1/D3,15,17379,13903,False,13903,1738,1738,frozen_full_bundle
+syn-checkout,Syn-Checkout,H(C0+C2),D,,"project exact-cent DGP, seeds 4501/4502/4503",7,6000,4800,False,4800,600,600,frozen_full_bundle
+syn-employment,Syn-Employment,H(C0+C2),D,,"project exact-cent DGP, seeds 4601/4602/4603",8,6000,4800,False,4800,600,600,frozen_full_bundle
+us-locations,US-locations,H(C0+C3),L,https://github.com/ShengzheXu/Permutation-aided-Fine-tuning/tree/a7fdd037a97b143022f168f1efda27181b005833,PAFT author commit a7fdd037a97b143022f168f1efda27181b005833,5,20400,14688,False,14688,1632,4080,state_coordinate_strict_interior

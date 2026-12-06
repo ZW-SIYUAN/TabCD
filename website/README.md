@@ -57,7 +57,7 @@ Only source and the paper assets are tracked. Do not commit `node_modules/`,
 - `src/lib/bike-demo.js` and `src/scripts/bike-demo.js`: finite-domain semantics
   and UI behavior. The demo illustrates `total = casual + registered` over
   integers 0–60 and does not perform model inference.
-- `public/ICDE2027.pdf`: the supplied manuscript, copied without modification.
+- `public/ICDE2027.pdf`: the earlier manuscript displayed on the site, copied without modification.
 - `public/citation.bib`: manuscript citation for the four authors.
 - `src/assets/paper/`: four figures rendered directly from the supplied PDF.
 - `PAPER_PROVENANCE.json`: PDF hash, figure numbers, crop coordinates, and hashes.

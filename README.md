@@ -1,6 +1,12 @@
 # From Rules to Rows: Exact Constrained Decoding for LLM-Based Tabular Synthesis
 
-[Project website and interactive demo](https://zw-siyuan.github.io/TabCD/) · [Paper](https://zw-siyuan.github.io/TabCD/ICDE2027.pdf)
+[Project website and interactive demo](https://zw-siyuan.github.io/TabCD/) · [Earlier manuscript](https://zw-siyuan.github.io/TabCD/ICDE2027.pdf)
+
+## Paper reproduction
+
+The [paper reproduction guide](reproduction/README.md) links to the artifact for the VLDB 2027 submission. It covers the 20 evaluated rule configurations, with data and rule manifests, experiment source snapshots, and saved results.
+
+## Quick start
 
 `src/cdtab/` implements the paper's TabCD compiler, exact projections, token masks, and reuse. Use Python 3.12. Internet access downloads pinned distilgpt2 weights from [Hugging Face](https://huggingface.co/distilgpt2) and the Computer Hardware dataset from UCI.
 

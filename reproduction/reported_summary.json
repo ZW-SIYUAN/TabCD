@@ -1,0 +1,43 @@
+{
+  "fig04": {
+    "defined_native_cells": 120,
+    "positive_native_cvr_cells": 106
+  },
+  "fig08": {
+    "great_positive_cvr_configurations": 18,
+    "tabcd_zero_cvr_configurations": 20,
+    "us_locations_great_cvr_percent": 20.36,
+    "syn_employment_great_cvr_percent": 99.94
+  },
+  "fig09": {
+    "metrics": [
+      "Shape",
+      "Trend",
+      "alpha-precision",
+      "beta-recall"
+    ],
+    "relative_change_percent": [
+      1.51,
+      3.21,
+      2.47,
+      7.48
+    ]
+  },
+  "table07": {
+    "tabcd_fastest": 14,
+    "tabcd_second_fastest": 5,
+    "tabcd_third_fastest": 1
+  },
+  "fig10": {
+    "mean_seconds": {
+      "TabCD": 87.02,
+      "without_projection_reuse": 150.12,
+      "without_prefix_plan_reuse": 157.29,
+      "without_both": 202.93
+    }
+  },
+  "fig11": {
+    "realtabformer_generation_ratio": 14.32
+  },
+  "source": "Values transcribed from the VLDB submission. The archived figure ledgers are separately identified."
+}
